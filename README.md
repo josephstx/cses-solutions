@@ -8,7 +8,7 @@ The CSES Problem Set is a collection of **algorithmic programming problems** des
 
 This repository serves as my personal connection of solutions while learning and practicing **competitive programming**
 
-## Solution Progress
+## Solutions Progress
 
 | Category | Solved |
 | ---------- | :------: |
@@ -22,7 +22,14 @@ This repository serves as my personal connection of solutions while learning and
 | String Algorithms | 0 / 0 |
 | Geometry | 0 / 0 |
 | Advanced Techniques | 0 / 0 |
-| Additional Problems | 0 / 0 |
+| Sliding Window Problems | 0 / 11 |
+| Interactive Problems | 0 / 6 |
+| Bitwise Operations | 0 / 11 |
+| Construction Problems | 0 / 8 |
+| Advanced Graph Problems | 0 / 0 |
+| Counting Problems | 0 / 0 |
+| Additional Problems I | 0 / 0 |
+| Additional Problems II | 0 / 0 |
 | Total | 17 / 0 |
 
 ## Getting Started 
