@@ -1,0 +1,40 @@
+# CSES Solutions
+
+A collection of solutions and editorials for the [CSES Problem Set](https://cses.fi/problemset/), implemented in **C++**.
+
+## About CSES
+
+The CSES Problem Set is a collection of **algorithmic programming problems** designed to develop problem-solving skills and strengthen knowlegde of **algorithms and data structures**.
+
+This repository serves as my personal connection of solutions while learning and practicing **competitive programming**
+
+## Solution Progress
+
+| Category | Solved |
+| ---------- | :------: |
+| Introductory Problems | 17 / 24 |
+| Sorting and Searching | 0 / 35 |
+| Dynamic Programming | 0 / 23 |
+| Graph Algorithms | 0 / 36 |
+| Range Queries | 0 / 0 |
+| Tree Algorithms | 0 / 0 |
+| Mathematics | 0 / 0 |
+| String Algorithms | 0 / 0 |
+| Geometry | 0 / 0 |
+| Advanced Techniques | 0 / 0 |
+| Additional Problems | 0 / 0 |
+| Total | 17 / 0 |
+
+## Getting Started 
+
+Interested in competitive programming or looking for a place to start practicing algorithms and data structures?
+
+Here are some useful resources to get started:
+
+ - [CSES Problem Set](https://cses.fi/problemset/) - A collection of programming problems organized by topic and difficulty.
+
+ - [Competitive Programmer's Handbook](https://cses.fi/book/book.pdf) - A free book covering fundamental concepts, algorithms and techniques used in competitive programming.
+
+ - [USACO Guide](https://usaco.guide/) - A free, structured learnig resource with tutorials, explanations and practice problems.
+
+ - [CP-Algorithms](https://cp-algorithms.com) - A comprehensive reference for algorithms and data structures commonly used in competitive programming.
